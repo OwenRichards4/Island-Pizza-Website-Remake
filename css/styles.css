@@ -341,11 +341,6 @@ p { margin: 0 0 1em; }
 @media (min-width: 900px) { .bar-intro { grid-template-columns: 1.15fr 1fr; } }
 .collage img { width: 100%; border-radius: var(--radius); box-shadow: 0 20px 50px rgba(0, 0, 0, .45); }
 
-/* Phones: collage runs edge to edge across the screen, like the photo at the top */
-@media (max-width: 699.98px) {
-  .collage { margin-left: calc(-1 * var(--pad-x)); margin-right: calc(-1 * var(--pad-x)); }
-  .collage img { border-radius: 0; box-shadow: none; }
-}
 
 .stats { list-style: none; display: flex; gap: 1rem; margin: 1.75rem 0 2rem; padding: 0; }
 .stats li {
