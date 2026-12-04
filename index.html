@@ -120,6 +120,10 @@
             </dl>
           </header>
           <article class="day-card today-card" id="today-special" hidden></article>
+          <button class="btn btn-outline week-toggle" type="button" aria-expanded="false" aria-controls="week-specials" hidden>
+            <span class="week-toggle-label">See the whole week</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
           <div class="week" id="week-specials"></div>
           <noscript><p class="center">Call <a href="tel:+16104047800">610-404-7800</a> for today's specials.</p></noscript>
         </div>
@@ -145,7 +149,7 @@
 
         <div class="collage" tabindex="0" aria-label="Photo collage, scrolls sideways on small screens">
           <picture>
-            <source media="(max-width: 699px)" srcset="images/collage-800.webp 800w, images/collage.webp 1500w" sizes="680px" type="image/webp">
+            <source media="(max-width: 699px)" srcset="images/collage-800.webp 800w, images/collage.webp 1500w" sizes="100vw" type="image/webp">
             <source srcset="images/collage.webp" type="image/webp">
             <img src="images/collage.jpg" alt="Collage of Island Pizza: the indoor bar and taps, the patio, the dining room, the staff and food" width="1500" height="750" loading="lazy">
           </picture>

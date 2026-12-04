@@ -157,6 +157,22 @@
     }
   }
 
+  /* ---------- Phones: fold the rest of the week behind a button ---------- */
+  function setupWeekToggle() {
+    const btn = document.querySelector(".week-toggle");
+    const week = document.getElementById("week-specials");
+    if (!btn || !week || !week.children.length) return;
+    const label = btn.querySelector(".week-toggle-label");
+    week.classList.add("is-collapsible");
+    btn.hidden = false;
+    btn.addEventListener("click", () => {
+      const open = !week.classList.contains("is-open");
+      week.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", String(open));
+      label.textContent = open ? "Hide the rest of the week" : "See the whole week";
+    });
+  }
+
   /* ---------- Drinks ---------- */
   function drinkCards(list, target) {
     if (!target) return;
@@ -195,6 +211,7 @@
   renderHours();
   renderMealTimes();
   renderSpecials();
+  setupWeekToggle();
   renderDrinks();
   setupNav();
   const y = document.getElementById("year");
