@@ -34,7 +34,7 @@ const MEAL_TIMES = { lunchStarts: "10:30", lunchEnds: "15:00" };
 const DAILY_SPECIALS = {
   monday: {
     lunch: [
-      { name: "???", price: "???" },
+      { name: "Small Hoagie with Fries", price: "$10.50" },
     ],
     dinner: [
       { name: "Family Stromboli", price: "$18.00" },
@@ -42,7 +42,7 @@ const DAILY_SPECIALS = {
   },
   tuesday: {
     lunch: [
-      { name: "Cheesesteak & Fries", price: "$11.50" },
+      { name: "Small Cheesesteak with Fries", price: "$11.50" },
     ],
     dinner: [
       { name: "Large Cheese Pizza", price: "$12.50" },
@@ -50,40 +50,35 @@ const DAILY_SPECIALS = {
   },
   wednesday: {
     lunch: [
-      { name: "Hoagie & Fries", price: "$12.50" },
+      { name: "Pork Sandwich with Fries", price: "$11.00" },
     ],
     dinner: [
-      { name: "Half-Price Wings", price: "50% off" },
-      { name: "Large Boardwalk Pizza", price: "$15.00" },
+      { name: "Large Boardwalk Pizza", price: "$12.50" },
+      { name: "All Wings", price: "50% off" },
     ],
   },
   thursday: {
     lunch: [
-      { name: "Cheeseburger & Fries", price: "$11.50" },
+      { name: "Cheeseburger with Fries", price: "$11.50" },
     ],
     dinner: [
-      { name: "2 Calzones or Strombolis", price: "$19.00" },
-      { name: "2 Large Cheesesteaks & Fries", price: "$24.00" },
+      { name: "2 Large Cheesesteaks or 2 Personal Strombolis with Fries", price: "$22.00" },
     ],
   },
   friday: {
     lunch: [
-      { name: "Cuban & Fries", price: "$10.50" },
+      { name: "Small Parm Sandwich with Fries", price: "$11.50" },
     ],
     dinner: [],
   },
   saturday: {
-    lunch: [
-      { name: "???", price: "???" },
-    ],
+    lunch: [],
     dinner: [
-      { name: "Cheesesteak & Large Pizza", price: "$22.00" },
+      { name: "Large Cheese Pizza & 12 Boneless Wings", price: "$21.00" },
     ],
   },
   sunday: {
-    lunch: [
-      { name: "???", price: "???" },
-    ],
+    lunch: [],
     dinner: [
       { name: "Sicilian Pizza", price: "$15.50" },
     ],
