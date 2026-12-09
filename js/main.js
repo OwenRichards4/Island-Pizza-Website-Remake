@@ -106,7 +106,7 @@
     return null;
   }
 
-  // Build one day's card: Lunch on top (only if there is one), Dinner below
+  // Build one day's card: Lunch on top, Dinner below (empty meals get a "No ... special" note)
   function fillDayCard(card, day, isToday) {
     const sp = DAILY_SPECIALS[day] || {};
     const active = isToday ? currentMeal() : null;
@@ -117,7 +117,6 @@
 
     [["lunch", "Lunch"], ["dinner", "Dinner"]].forEach(([key, label]) => {
       const items = sp[key] || [];
-      if (!items.length && key === "lunch") return;
       const block = el("div", "meal-block");
       const title = el("p", "meal", label);
       if (active === key) title.append(el("span", "badge badge-now", "Now"));
@@ -125,7 +124,7 @@
       if (items.length) {
         block.append(specialList(items));
       } else {
-        block.append(el("p", "special-none", "No dinner special on " + cap(day) + "s"));
+        block.append(el("p", "special-none", "No " + key + " special on " + cap(day) + "s"));
       }
       card.append(block);
     });

@@ -28,9 +28,8 @@ const MEAL_TIMES = { lunchStarts: "10:30", lunchEnds: "15:00" };
 
 /* ---------- DAILY FOOD SPECIALS ----------
    Each day has a lunch list and a dinner list.
-   - Lunch only shows on days that have a lunch special.
-   - Dinner always shows; an empty dinner list shows a friendly
-     "no dinner special" note (like Fridays). */
+   - An empty list [] shows a "No lunch/dinner special on ...s" note
+     (like Friday dinner or Saturday lunch). */
 const DAILY_SPECIALS = {
   monday: {
     lunch: [
