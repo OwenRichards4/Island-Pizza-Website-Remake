@@ -177,7 +177,7 @@
     if (!target) return;
     list.forEach((d) => {
       const card = el("article", "drink");
-      card.append(el("h4", null, d.name), el("p", null, d.ingredients.join(" · ")));
+      card.append(el("h4", null, d.name), el("p", null, d.ingredients.join("\u00a0· ")));
       target.append(card);
     });
   }

@@ -87,19 +87,25 @@ const DAILY_SPECIALS = {
 /* ---------- SEASONAL DRINK SPECIALS ----------
    Change "season" and swap the list when the menu changes. */
 const DRINK_SPECIALS = {
-  season: "Fall",
+  season: "Winter",
   drinks: [
-    { name: "Apple Crush",             ingredients: ["Cinnamon-sugar rim", "Vodka", "Apple cider", "Ginger ale"] },
-    { name: "Fall Margarita",          ingredients: ["Cinnamon-sugar rim", "Tequila", "Triple sec", "Agave", "Apple cider", "Ginger ale"] },
-    { name: "Maple Old Fashioned",     ingredients: ["Maple Knob Creek", "Bitters", "Simple syrup", "Orange slice", "Cherries"] },
-    { name: "Pumpkin White Russian",   ingredients: ["Caramel vodka", "Heavy whipping cream", "Pumpkin flavoring"] },
-    { name: "Caramel Mule",            ingredients: ["Caramel vodka", "Ginger beer", "Apple cider", "Lime & lemon wedges", "Cinnamon stick"] },
-    { name: "Caramel Apple Creamsicle", ingredients: ["Caramel vodka", "Apple cider", "Heavy whipping cream"] },
+    { name: "Sugar Cookie Martini",      ingredients: ["Vanilla vodka", "Baileys", "Amaretto", "Heavy cream", "Sugar rim"] },
+    { name: "Eggnog Espresso Martini",   ingredients: ["Holla Vodka", "Kahlúa", "Espresso mix", "Eggnog"] },
+    { name: "Salted Caramel Martini",    ingredients: ["Caramel vodka", "Baileys", "Heavy cream", "Caramel drizzle", "Salt rim"] },
+    { name: "Cranberry Mule",            ingredients: ["Holla Vodka", "Ginger beer", "Cranberry juice", "Fresh lime juice"] },
+    { name: "Cranberry Margarita",       ingredients: ["Hidden Still Tequila", "Triple sec", "Cranberry juice", "Fresh lime juice", "Agave syrup"] },
+    { name: "Winter Cosmo",              ingredients: ["Holla Vanilla Vodka", "Cherry vodka", "Lime juice", "Cranberry juice", "Sugar rim"] },
+    { name: "Rudolph Punch",             ingredients: ["Holla Vodka", "Fresh orange juice", "Cranberry juice", "Ginger ale"] },
+    { name: "The Grinch",                ingredients: ["Melon liqueur", "Triple sec", "Lemonade", "Splash of grenadine"] },
+    { name: "Gingerbread Man",           ingredients: ["Fireball", "Baileys", "Butterscotch schnapps", "Heavy cream"] },
+    { name: "Blackberry Bourbon Smash",  ingredients: ["David E. Lee Bourbon", "Lime juice", "Blackberry purée", "Club soda"] },
+    { name: "Peanut Butter White Russian", ingredients: ["Screwball Peanut Butter Whiskey", "Kahlúa", "Heavy cream"] },
+    { name: "Orange Crush",              ingredients: ["Holla Vodka", "Triple sec", "Sprite", "Fresh-squeezed orange juice"] },
   ],
 };
 
 /* ---------- HOUSE FAVORITES (year-round drinks) ---------- */
 const HOUSE_DRINKS = [
-  { name: "Island Relaxer", ingredients: ["Rum", "Malibu", "Orange juice", "Pineapple juice", "Grenadine"] },
-  { name: "Island Jill",    ingredients: ["Rum", "Pineapple juice", "Orange juice", "Sprite", "Grenadine"] },
+  { name: "Island Relaxer", ingredients: ["Holla Vodka", "Malibu", "Peach schnapps", "Pineapple juice", "Orange juice", "Grenadine"] },
+  { name: "Island Jill",    ingredients: ["Rum", "Malibu", "Orange juice", "Pineapple juice", "Sprite", "Grenadine"] },
 ];
