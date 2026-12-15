@@ -100,7 +100,6 @@ const DRINK_SPECIALS = {
     { name: "Gingerbread Man",           ingredients: ["Fireball", "Baileys", "Butterscotch schnapps", "Heavy cream"] },
     { name: "Blackberry Bourbon Smash",  ingredients: ["David E. Lee Bourbon", "Lime juice", "Blackberry purée", "Club soda"] },
     { name: "Peanut Butter White Russian", ingredients: ["Screwball Peanut Butter Whiskey", "Kahlúa", "Heavy cream"] },
-    { name: "Orange Crush",              ingredients: ["Holla Vodka", "Triple sec", "Sprite", "Fresh-squeezed orange juice"] },
   ],
 };
 
@@ -108,4 +107,5 @@ const DRINK_SPECIALS = {
 const HOUSE_DRINKS = [
   { name: "Island Relaxer", ingredients: ["Holla Vodka", "Malibu", "Peach schnapps", "Pineapple juice", "Orange juice", "Grenadine"] },
   { name: "Island Jill",    ingredients: ["Rum", "Malibu", "Orange juice", "Pineapple juice", "Sprite", "Grenadine"] },
+  { name: "Orange Crush",   ingredients: ["Holla Vodka", "Triple sec", "Sprite", "Fresh-squeezed orange juice"] },
 ];
